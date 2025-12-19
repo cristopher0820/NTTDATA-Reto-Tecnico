@@ -1,4 +1,0 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="1" failures="0" name="com.exercise.saucedemo.tests.CompletePurchaseTest" skipped="0" tests="1" time="0.26" timestamp="2025-12-17 11:42:14"><testcase classname="com.exercise.saucedemo.tests.CompletePurchaseTest" name="User can complete a purchase flow"><error message="'java.io.OutputStream org.openqa.selenium.chrome.ChromeDriverService$Builder.getLogOutput(java.lang.String)'" type="java.lang.NoSuchMethodError">'java.io.OutputStream org.openqa.selenium.chrome.ChromeDriverService$Builder.getLogOutput(java.lang.String)'</error><system-err>'java.io.OutputStream org.openqa.selenium.chrome.ChromeDriverService$Builder.getLogOutput(java.lang.String)'
-com.exercise.saucedemo.steps.PurchaseSteps.loginWithStandardUser(PurchaseSteps.java:29)
-com.exercise.saucedemo.tests.CompletePurchaseTest.user_can_complete_a_purchase_flow(CompletePurchaseTest.java:19)
-</system-err></testcase></testsuite>
