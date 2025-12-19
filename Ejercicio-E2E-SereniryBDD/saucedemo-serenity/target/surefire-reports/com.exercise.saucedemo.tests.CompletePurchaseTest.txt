@@ -1,0 +1,9 @@
+-------------------------------------------------------------------------------
+Test set: com.exercise.saucedemo.tests.CompletePurchaseTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.711 s <<< FAILURE! -- in com.exercise.saucedemo.tests.CompletePurchaseTest
+com.exercise.saucedemo.tests.CompletePurchaseTest.user_can_complete_a_purchase_flow -- Time elapsed: 0.270 s <<< ERROR!
+java.lang.NoSuchMethodError: 'java.io.OutputStream org.openqa.selenium.chrome.ChromeDriverService$Builder.getLogOutput(java.lang.String)'
+	at com.exercise.saucedemo.steps.PurchaseSteps.loginWithStandardUser(PurchaseSteps.java:29)
+	at com.exercise.saucedemo.tests.CompletePurchaseTest.user_can_complete_a_purchase_flow(CompletePurchaseTest.java:19)
+

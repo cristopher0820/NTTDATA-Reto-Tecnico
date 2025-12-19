@@ -1,0 +1,6 @@
+com/exercise/saucedemo/tests/CompletePurchaseTest.class
+com/exercise/saucedemo/pages/CartPage.class
+com/exercise/saucedemo/steps/PurchaseSteps.class
+com/exercise/saucedemo/pages/InventoryPage.class
+com/exercise/saucedemo/pages/CheckoutPage.class
+com/exercise/saucedemo/pages/LoginPage.class

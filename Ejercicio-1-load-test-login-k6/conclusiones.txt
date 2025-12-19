@@ -1,0 +1,4 @@
+El sistema logró mantener una tasa de llegada constante de 20 TPS durante 60 segundos.
+El tiempo de respuesta del percentil 95 se mantuvo por debajo de 1 segundos durante la prueba.
+La tasa de error fue mayor del umbral requerido del 3 %.
+El punto final demostró un rendimiento mejorable ya que se encontró un gran porcentaje de error en base a la metrica establecida
